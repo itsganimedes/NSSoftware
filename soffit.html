@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - NSS</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/header_nav.css">
+    <link rel="stylesheet" href="css/boxes.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/preview.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="img/NSSlogo2-removebg-preview.png">
+</head>
+<body>
+    <div id="container">
+        <div class="header-nav">
+            <header class="navbar">
+                <div class="brand">
+                    <img src="img/NSSlogo2-removebg-preview.png" id="logo" alt="Logo">
+                    <h1>NSSoftware</h1>
+                </div>
+
+                <button class="burger-menu" id="burger-btn" aria-label="Abrir menú">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+
+                <nav class="nav-links" id="nav-links">
+                    <a href="index.html" class="active">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="herramientas.html">Herramientas</a>
+                <a href="info.html">Cómo Funciona</a>
+                <a href="contacto.html">Contacto</a>
+                </nav>
+            </header>
+        </div>
+        
+        <main class="product-preview">
+
+            <p class="title">Soffit</p>
+
+            <p class="info-2">
+                Soffit es un sistema diseñado y desarrollado para entrenadores y profesores de disciplinas físicas. Permite llevar un control fino de los alumnos, fechas de pago y evolución a lo largo del tiempo. Es sencillo de utilizar y contiene funciones extremadamente útiles. <br>
+                Soffit es el paso que necesitas para profesionalizar tu proceso de enseñanza y entrenamiento.
+            </p>
+
+            <a href="Soffit v1.1.zip" class="download_button" download=""><i class="fa-solid fa-download"></i> Descargar Version Gratuita</a>
+
+            <p class="title">Características</p>
+
+            <div id="container-caracteristicas">
+                <ul class="ul">
+                    <li>Carga y baja de alumnos y sus datos</li>
+                    <li>Control de fechas de pago e inscripciones</li>
+                    <li>Alta, baja y modificación de planes</li>
+                    <li>Control de estado de alumno</li>
+                    <li>Gestión de asistencias</li>
+                    <li>Envío automático de documentos de bienvenida, pagos y deudas</li>
+                    <li>Gestión de indicadores y evolución temporal en gráficos</li>
+                </ul>
+            </div>
+
+            <p class="title" style="margin-top: 2rem;">Recorrido Visual</p>
+            
+            <div class="carousel-container">
+                <div class="carousel-track-wrapper">
+                    <div class="carousel-track" id="carouselTrack">
+                        
+                        <div class="carousel-slide active" data-index="0">
+                            <img src="img/Soffit/Inicio.png" alt="Pantalla de Inicio de Soffit">
+                        </div>
+                        <div class="carousel-slide" data-index="1">
+                            <img src="img/Soffit/NuevoAlumno.png" alt="Pantalla de Nuevo Alumno">
+                        </div>
+                        <div class="carousel-slide" data-index="2">
+                            <img src="img/Soffit/PDFBienvenida.png" alt="Vista previa de PDF de Bienvenida">
+                        </div>
+                        <div class="carousel-slide" data-index="3">
+                            <img src="img/Soffit/MisAlumnos.png" alt="Listado de Mis Alumnos">
+                        </div>
+                        <div class="carousel-slide" data-index="4">
+                            <img src="img/Soffit/Estado.png" alt="Estado de cuenta del alumno">
+                        </div>
+                        <div class="carousel-slide" data-index="5">
+                            <img src="img/Soffit/Deudores.png" alt="Listado de Deudores">
+                        </div>
+                        <div class="carousel-slide" data-index="6">
+                            <img src="img/Soffit/RenovarPago.png" alt="Pantalla de Renovar Pago">
+                        </div>
+                        <div class="carousel-slide" data-index="7">
+                            <img src="img/Soffit/MisPlanes.png" alt="Configuración de Mis Planes">
+                        </div>
+                        <div class="carousel-slide" data-index="8">
+                            <img src="img/Soffit/Asistencias.png" alt="Control de Asistencias">
+                        </div>
+                        <div class="carousel-slide" data-index="9">
+                            <img src="img/Soffit/MisDatos.png" alt="Pantalla de Mis Datos">
+                        </div>
+                        <div class="carousel-slide" data-index="10">
+                            <img src="img/Soffit/MisIndicadores.png" alt="Vista de Mis Indicadores">
+                        </div>
+                        <div class="carousel-slide" data-index="11">
+                            <img src="img/Soffit/Indicadores.png" alt="Panel de Indicadores">
+                        </div>
+                        <div class="carousel-slide" data-index="12">
+                            <img src="img/Soffit/PDFIndicadores.png" alt="Reporte PDF de Indicadores">
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="carousel-btn next-btn" id="nextBtn" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+
+            <div class="carousel-caption-container" id="captionContainer">
+                <p class="img-desc active-caption">Soffit te entrega una interfaz elegante y fácil de entender. Sus colores brillantes te mantienen desipierto.</p>
+                <p class="img-desc ">Registra a tus alumnos en segundos.</p>
+                <p class="img-desc ">Y envíales automáticamente un documento formal a sus correos.</p>
+                <p class="img-desc ">Chequea la lista de inscriptos en cualquier momento.</p>
+                <p class="img-desc ">Echa un vistazo a cualquier dato de tus alumnos: ¿su cuota está al día?, ¿cuál es su número de teléfono?</p>
+                <p class="img-desc ">Envía correos formales de forma automática a tus alumnos que deben la cuota, recordandoles sobre el pago.</p>
+                <p class="img-desc ">Y renueva su pago en pocos clicks.</p>
+                <p class="img-desc ">Crea y modifica tus propios planes y categorías para inscribir a las personas.</p>
+                <p class="img-desc ">Registra cada asistencia en tiempo exacto.</p>
+                <p class="img-desc ">Modifica tus datos y los de tu negocio para mantener todo prolijo y profesional.</p>
+                <p class="img-desc ">Crea tus propios indicadores físicos y asignalos a tus alumnos.</p>
+                <p class="img-desc ">Chequea la evolución a lo largo del tiempo de tus alumnos sobre tus propios indicadores. De forma gráfica y clara.</p>
+                <p class="img-desc ">Y envíales sus avances para mantenerlos motivados y al tanto.</p>
+            </div>
+
+            <p class="title">Características Técnicas</p>
+
+            <p class="info-2"><b>Soffit:</b> SQLite · Local · Sin internet.</p>
+            <p class="info-2">Compatible con Windows.</p>
+            <p class="info-2">Instalación liviana y guiada.</p>
+            <p class="info-2">Licencia mensual.</p>
+
+            <a class="boton" href="https://wa.me/5492645128508?text=¡Hola!%20Quiero%20saber%20más%20sobre%20Soffit." target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> Solicitar
+            </a>
+
+            <a href="index.html" class="b_volver">Volver</a>
+
+        </main>
+
+
+    </div>
+<footer>
+
+        <div class="seccion">
+            <section>
+                <p style="width: fit-content; font-size: 1.2rem; margin: 1rem 0;">North Star Software &copy;</p>
+                <p>Construimos futuro, facilitamos procesos. Optimizá tu negocio con nosotros y dale un soporte tecnológico.</p>
+            </section>
+
+            <section>
+
+                <b>Compañía</b>
+
+                <a href="sobrenosotros.html">Sobre nosotros</a>
+                <a href="trabajoscompletados.html">Trabajos completados</a>
+                <a href="politicasylegal.html">Políticas y legal</a>
+                <a href="trabajaconnosotros.html">Trabajá con nosotros</a>
+            </section>
+        </div>
+
+        <div class="seccion">
+            <section>
+                <b>Soluciones</b>
+
+                <a href="cashreg.html">Cashreg</a>
+                <a href="gym.html">GGYM</a>
+                <a href="posko.html">POSKo</a>
+                
+            </section>
+            
+            <section>
+                <b>Contacto</b>
+
+                <a><i class="fa-solid fa-envelope"></i> nssoftware.soporte@gmail.com</a>
+                <a><i class="fa-brands fa-instagram"></i> nssoftware_</a>
+                <a><i class="fa-solid fa-phone"></i> +54 9 264 512-8508</a>
+            </section>
+        </div>
+    </footer>
+
+    <script>
+        const options = document.querySelectorAll('.selectitem .option');
+
+        options.forEach(option => {
+            option.addEventListener('click', () => {
+                // Cambiar clase activa
+                options.forEach(opt => opt.classList.remove('active'));
+                option.classList.add('active');
+
+                // Redirigir a otra página
+                const page = option.getAttribute('data-page');
+                if(page){
+                    window.location.href = page; // Aquí hace la navegación
+                }
+            });
+        });
+    </script>
+
+    <script src="./js/setprices.js"></script>
+    <script src="js/burger_menu.js"></script>
+    <script src="js/carousel.js"></script>
+</body>
+</html>
